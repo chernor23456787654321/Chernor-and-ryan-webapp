@@ -1,0 +1,33 @@
+h1{
+    color: white;
+text-align: center;
+}
+p{
+ font-weight: bold;
+  text-align: left;
+  width:500px
+    
+}
+
+body{
+  background-color: blue;
+}
+
+.white-box {
+    background-color: white;
+    color: black;
+    padding: 50px;
+    border-radius: 8px;
+    width: 450px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.states button {
+     padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+    margin-top: 40px;
+}

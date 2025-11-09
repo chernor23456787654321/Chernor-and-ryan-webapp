@@ -1,0 +1,57 @@
+<link rel ="stylesheet" href="testing.css">
+    <h1>Take this test to see how much you have learned about Australia's pollution problem</h1>
+    <div class="whitebox">
+        <form>
+            <label for="q1">1. What is the primary source of ocean pollution in Queensland?</label><br>
+            <input type="radio" id="a1" name="q1" value="a"> Industrial and agricultural runoff<br>
+            <input type="radio" id="b1" name="q1" value="b"> Oil spills<br>
+            <input type="radio" id="c1" name="q1" value="c"> Overfishing<br><br>
+
+            <label for="q2">2. Which Australian state is known for its clean environment but still faces ocean pollution challenges?</label><br>
+            <input type="radio" id="a2" name="q2" value="a"> New South Wales<br>
+            <input type="radio" id="b2" name="q2" value="b"> Tasmania<br>
+            <input type="radio" id="c2" name="q2" value="c"> Victoria<br><br>
+
+            <label for="q3">3. What type of waste is commonly found along South Australia's beaches?</label><br>
+            <input type="radio" id="a3" name="q3" value="a"> Organic waste<br>
+            <input type="radio" id="b3" name="q3" value="b"> Plastic debris from fishing gear and boats<br>
+            <input type="radio" id="c3" name="q3" value="c"> Glass bottles<br><br>
+
+            <label for="q4">4. How does the Australian Capital Territory contribute to ocean pollution?</label><br>
+            <input type="radio" id="a4" name="q4" value="a"> Through its rivers that flow into the Murray-Darling Basin<br>
+            <input type="radio" id="b4" name="q4" value="b"> By direct coastal pollution<br>
+            <input type="radio" id="c4" name="q4" value="c"> Through air pollution<br><br>
+            <label for="q5">5. What initiatives are being taken to reduce ocean pollution in Australia?</label><br>
+            <input type="radio" id="a5" name="q5" value="a"> Community clean-up events and stricter waste management laws<br>
+            <input type="radio" id="b5" name="q5" value="b"> Increasing industrial activities<br>
+            <input type="radio" id="c5" name="q5" value="c"> Promoting single-use plastics<br><br>
+
+            <div id="result" style="margin:10px 0; font-weight:bold;"></div>
+
+            <input type="submit" value="Submit">
+        </form>
+        <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            let score = 0;
+            if (document.querySelector('input[name="q1"][value="a"]').checked) score++;
+            if (document.querySelector('input[name="q2"][value="b"]').checked) score++;
+            if (document.querySelector('input[name="q3"][value="b"]').checked) score++;
+            if (document.querySelector('input[name="q4"][value="a"]').checked) score++;
+            if (document.querySelector('input[name="q5"][value="a"]').checked) score++;
+            document.getElementById('result').textContent = `Your score: ${score} out of 5`;
+            let  feedback = '';
+        if (score === 5) {
+            feedback = 'Great job!';
+        } else if (score === 0) {
+            feedback = 'Try and read through our webapp to answer questions.';
+        } else {
+            feedback = `You scored ${score}. Keep trying!`;
+        }
+        document.getElementById('result').textContent += ` ${feedback}`;
+    });
+        </script>
+       
+
+    
+    <button onclick="window.location.href='Homepage.html'">Return to Homepage</button>

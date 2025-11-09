@@ -1,0 +1,23 @@
+h1{
+    color: white;
+text-align: center;
+}
+p{
+ font-weight: bold;
+  text-align: left;
+  width:500px
+    
+}
+
+body{
+  background-color: blue;
+}
+
+.whitebox{
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 0px;
+    width: 500px;
+
+}
